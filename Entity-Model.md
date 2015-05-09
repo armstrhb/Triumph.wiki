@@ -1,0 +1,58 @@
+# Entity Models
+This page will describe the **entities** within Triumph.  An entity is an object model, such as an achievement.
+
+## Achievement
+
+* **ID** - The unique identifier of this achievement.
+* **Title** - The main name of this achievement.
+* **Realm** - Foreign Key for the owning realm for this achievement.
+* **Category** - Foreign Key for the type of achievement this is.
+* **Rarity** - Foreign key for the rarity level of this achievement.
+* **Points** - Number of "reputation" points gained when this achievement is obtained.
+* **Created** - Date this achievement was created.
+* **Updated** - Date this achievement was updated.
+* **ActiveStart** - Date this achievement went active.
+* **ActiveEnd** - Date this achievement become inactive.
+* **Repeatable** - A boolean for weather this achievement can be repeated.
+* **Description** - A short description for the achievement, and what it takes to obtain it.
+
+## Rarity
+
+* **ID** - The unique identifier of this rarity type.
+* **Name** - The name of this rarity.
+
+## Achievement Category
+
+* **ID** - The unique identifier of this achievement type.
+* **Name** - The name of this category.
+
+## Realm
+
+* **ID** - The unique identifier for this realm.
+* **Name** - The name of this realm.
+* **Active** - Boolean for whether this realm is active or not.
+* **AdminGroupID** - Foreign key for the administrating group.
+
+## Achievement Progress
+*This will map out each user's progress toward achievements. Coming soon.*
+
+## User
+* **ID** - Unique identifier for the user.
+* **Username** - The username for the user. Unique.
+* **Created** - The date when this user was created.
+
+*more to come.*
+
+## User Realm Mappings
+* **ID** - Unique identifier for this user realm mapping.
+* **UserID** - Foreign key for the user.
+* **RealmID** - Foreign key for the realm.
+
+## Group
+* **ID** - Unique identifier for this role.
+* **Name** - The name of the group.
+
+## User Group Mappings
+* **ID** - Unique identifier for this user group mapping.
+* **UserID** - Foreign key for the user.
+* **GroupID** - Foreign key for the group.
