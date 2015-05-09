@@ -48,7 +48,7 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **ID** - Unique identifier for the user.
 * **Username** - The username for the user. Unique.
 * **Created** - The date when this user was created.
-* *more to come.*
+* **Active** - Boolean for whether this user is active.
 
 ## User Realm Mappings
 * **ID** - Unique identifier for this user realm mapping.
