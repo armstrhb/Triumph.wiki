@@ -14,6 +14,7 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **ActiveStart** - Date this achievement went active.
 * **ActiveEnd** - Date this achievement become inactive.
 * **Repeatable** - A boolean for weather this achievement can be repeated.
+* **RequiredTicks** - A number of ticks that will unlock this achievement (think kill 10 rats).
 * **Description** - A short description for the achievement, and what it takes to obtain it.
 
 ## Rarity
@@ -34,14 +35,20 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **AdminGroupID** - Foreign key for the administrating group.
 
 ## Achievement Progress
-*This will map out each user's progress toward achievements. Coming soon.*
+* **ID** - Unique identifier for this progress.
+* **AchievementID** - Foreign key for achievement.
+* **UserID** - Foreign key for user.
+* **Created** - Date this progress first began.
+* **Updated** - Date this progress was last updated.
+* **Ticks** - The number of tick of progress made so far.
+* **Completed** - Boolean on whether the progress made for this achievement is complete.
+* **CompleteDate** - Date this progress was completed.
 
 ## User
 * **ID** - Unique identifier for the user.
 * **Username** - The username for the user. Unique.
 * **Created** - The date when this user was created.
-
-*more to come.*
+* *more to come.*
 
 ## User Realm Mappings
 * **ID** - Unique identifier for this user realm mapping.
