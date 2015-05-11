@@ -13,7 +13,7 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **Updated** - Date this achievement was updated.
 * **ActiveStart** - Date this achievement went active.
 * **ActiveEnd** - Date this achievement become inactive.
-* **Repeatable** - A boolean for weather this achievement can be repeated.
+* **Repeatable** - A boolean for whether this achievement can be repeated.
 * **RequiredTicks** - A number of ticks that will unlock this achievement (think kill 10 rats).
 * **Description** - A short description for the achievement, and what it takes to obtain it.
 
