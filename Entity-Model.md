@@ -60,6 +60,6 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **Name** - The name of the group.
 
 ## User Group Mappings
-* **ID** - Unique identifier for this user group mapping.
+* **AdminID** - Unique identifier for this user group mapping.
 * **UserID** - Foreign key for the user.
 * **GroupID** - Foreign key for the group.
