@@ -32,7 +32,7 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **ID** - The unique identifier for this realm.
 * **Name** - The name of this realm.
 * **Active** - Boolean for whether this realm is active or not.
-* **GroupID** - Foreign key for the administrating group.
+* **AdminGroupID** - Foreign key for the administrating group.
 
 ## Achievement Progress
 * **ID** - Unique identifier for this progress.
