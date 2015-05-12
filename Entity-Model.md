@@ -56,10 +56,10 @@ This page will describe the **entities** within Triumph.  An entity is an object
 * **RealmID** - Foreign key for the realm.
 
 ## Group
-* **ID** - Unique identifier for this role.
+* **AdminGroupID** - Unique identifier for this role.
 * **Name** - The name of the group.
 
 ## User Group Mappings
-* **AdminID** - Unique identifier for this user group mapping.
+* **ID** - Unique identifier for this user group mapping.
 * **UserID** - Foreign key for the user.
-* **GroupID** - Foreign key for the group.
+* **AdminGroupID** - Foreign key for the group.
